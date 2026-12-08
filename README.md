@@ -57,6 +57,11 @@ Project Deliverables
 Conclusion
 
 This project demonstrates the importance of data cleaning and preparation in ensuring data quality and reliability before conducting further analysis and generating meaningful insights.
+
 Author --> Aura Team
+  Team Members
+    *Alaa Ibrahim:* [@alaaibrahim1512](https://github.com/alaaibrahim1512)
+    *Habiba Mohamed:*[@habiiba-mohamed505](https://github.com/habiiba-mohamed505)
+    
 
 
